@@ -1,0 +1,30 @@
+[
+  {
+    "id": "book-1",
+    "title": "Time stops at Shamli",
+    "author": "Ruskin Bond",
+    "year": 2003,
+    "genre": "Mystery/Adventure"
+  },
+  {
+    "id": "book-2",
+    "title": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "year": 1937,
+    "genre": "Fantasy"
+  },
+  {
+    "id": "book-3",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "year": 1813,
+    "genre": "Classic"
+  },
+  {
+    "id": "9b658b97-99fd-49b3-b41a-f3f54cf860e7",
+    "title": "DSA",
+    "author": "Harsh",
+    "year": 2026,
+    "genre": "CS"
+  }
+]
